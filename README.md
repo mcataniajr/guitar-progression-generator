@@ -5,8 +5,7 @@ whether to use 7th chords, and the app shows the chords with a diagram for each 
 
 **Live site:** https://mcataniajr.github.io/guitar-progression-generator/
 
-**Video walkthrough:** VIDEO LINK HERE (replace this with the public video link; the video is 5 minutes or less and
-shows the address of the deployed site)
+**Video walkthrough:** https://youtu.be/eamH_VWnP8M
 
 Made by Michael Catania Jr for a Computer Science final project at the University of Delaware.
 
