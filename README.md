@@ -42,3 +42,5 @@ Made by Michael Catania Jr for a Computer Science final project at the Universit
 ## Use of AI
 I used Claude (Anthropic) to help plan, write, and test this project. The conversation is saved as
 `claude-conversation.md`.
+
+Built with Python and Drafter
